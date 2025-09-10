@@ -1,0 +1,125 @@
+#main{
+    display: flex;
+    flex-direction:column;
+    justify-content: end;
+}
+.cloud{
+     width:3500px;
+    height:700px;
+    background-color:skyblue;
+    display:flex;
+    flex-direction: column;
+    justify-content:space-between;
+    padding-bottom:70px;
+}
+@keyframes backgroundChange {
+  0% {
+    background-color: skyblue;
+  }
+  100% {
+    background-color:black;  
+  }
+}
+
+.cloud1{
+  animation: cloud1 12s linear infinite;
+}
+@keyframes cloud1{
+    0%{
+        transform: translateX(0);
+    }
+    100%{
+     transform: translateX(3000px);
+
+    }
+}
+.cloud2{
+    animation: cloud2 15s linear infinite;
+}
+@keyframes cloud2{
+    0%{
+        transform: translate(3000px);
+    }
+    100%{
+        transform: translate(0px);
+    }
+}
+.cloud3{
+     animation: cloud2 20s linear infinite;
+}
+@keyframes cloud1{
+    0%{
+        transform: translateX(0);
+    }
+    100%{
+     transform: translateX(3000px);
+
+    }
+}
+.sun{
+    margin-left:400px;
+    position: relative; 
+    animation: moveImage 10s  ease-in 3s infinite;
+}
+@keyframes moveImage {
+    0% {
+        top: 0;
+    }
+    50%{
+        bottom:10px;
+    }
+    100% {
+        top:550px; /* move right by 300px */
+    }
+}
+
+.mount{
+    width:3500px;
+    height:700px;
+    background-color:skyblue;
+    display: flex;
+    flex-direction: row;
+    justify-content:start;
+}
+
+.mount1{
+    width: 1300px;
+    height:800px;
+    background-color:orange;
+    transform: rotate(45deg);
+    margin-top:200px;
+    margin-right:100px;
+}
+.mount2{
+    width: 1300px;
+    height:1000px;
+    background-color:orange ;
+        transform: rotate(45deg);
+        margin-left:20px ;
+}
+.mount22{
+    width: 1300px;
+    height:1000px;
+    background-color:orange ;
+        transform: rotate(45deg);
+        margin-left:20px ;
+}
+
+.mount3{
+    width: 800px;
+    height: 700px;
+    background-color:orange;
+        transform: rotate(45deg);
+            margin-top:200px;
+}
+.final{
+    width:3500px;
+    height:700px;
+    background-color:orange;
+    display: flex;
+    flex-direction: row;
+
+}
+.mount11{
+    padding-bottom:100px;    
+}
